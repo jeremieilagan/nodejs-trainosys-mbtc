@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Activity 6 Part 2 - Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- defer --> 
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Heading 1-->
+    <div class="box-container">
+        <form id="registrationForm" method="get">
+            <div>
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Username"></input>
+            <p class="hello-world" id="usernameError"></p>
+            </div>
+            <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Password"></input>
+            <p class="hello-world" id="passwordError"></p>
+            </div>
+            <div>
+            <label for="password">Confirm password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm password"></input>
+            <p class="hello-world" id="confirmPasswordError"></p>
+            </div>
+            <button id="registerButton">Register</button>
+        </form>
+    </div>
+</body>
+</html> 
